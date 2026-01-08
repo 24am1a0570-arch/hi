@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Photography Portfolio</h1>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=1" alt="Nature"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/700?random=2" alt="Architecture"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/500?random=3" alt="Travel"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/800?random=4" alt="City"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=5" alt="People"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/600?random=6" alt="Abstract"></div>
+    </main>
+
+    <div id="lightbox" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="full-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
